@@ -31,7 +31,7 @@ PAGINAS = {
     "/quem-somos/": True,
     "/contato/": True,
     "/blog/": True,
-    "/blog/energia-solar-vale-a-pena-2026-lei-14300/": True,
+    "/blog/energia-solar-vale-a-pena-2027/": True,
     "/blog/bateria-anti-apagao-sistema-hibrido/": True,
     "/blog/energia-solar-curitiba-vale-a-pena/": True,
     "/blog/bateria-para-apagao-curitiba/": True,
