@@ -4,7 +4,7 @@
 
 ## O que a SONUN faz
 
-- Energia solar conectada à rede (on-grid): redução de até 85% na conta de luz, com inversor string ou microinversores.
+- Energia solar conectada à rede (on-grid): redução de até 80% na conta de luz, com inversor string ou microinversores.
 - Energia solar com baterias (sistema híbrido): se a rede da concessionária cair, a casa ou o comércio continua com luz em milissegundos; as baterias também podem ser usadas no horário de pico.
 - Baterias sem energia solar: baterias de lítio carregadas pela rede elétrica, sem painéis, para residências, comércios e indústrias — backup na falta de luz, peak shaving e time shifting (carregar no horário mais barato e usar na ponta).
 - BESS para empresas: armazenamento em baterias para indústria, comércio e agro — peak shaving, backup crítico e time shifting.
@@ -23,7 +23,7 @@
 
 - Região atendida: Curitiba, São José dos Pinhais, Pinhais, Colombo, Araucária, Fazenda Rio Grande, Campo Largo, Almirante Tamandaré, Piraquara, Quatro Barras e Campina Grande do Sul (PR), com equipe própria na Região Metropolitana de Curitiba; Balneário Camboriú e Vale do Itajaí (SC).
 - Financiamento em até 72 parcelas com até 120 dias de carência, sujeito a análise de crédito.
-- Os percentuais de economia ("até 85%") são máximos e dependem do consumo e do projeto de cada cliente.
+- Os percentuais de economia ("até 80%") são máximos e dependem do consumo e do projeto de cada cliente.
 - Contato: WhatsApp (47) 98869-2568 · contato@sonun.com.br · Instagram @sonunsolar
 
 ## Baterias para sistema solar: perguntas comuns
