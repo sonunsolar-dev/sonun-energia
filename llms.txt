@@ -45,7 +45,7 @@
 
 - Preciso ter painéis solares para instalar baterias? Não. As baterias carregam pela rede elétrica; os painéis são opcionais e podem ser acrescentados depois com inversor híbrido.
 - Peak shaving: as baterias cobrem os picos de consumo e a demanda puxada da rede fica menor; serve principalmente para quem paga demanda contratada (média tensão) e quer evitar multa por ultrapassagem.
-- Time shifting: carregar pela rede no horário mais barato e usar no horário de ponta; faz sentido na Tarifa Branca (baixa tensão) ou na tarifa horária do Grupo A (média tensão). Se compensa depende da diferença entre os preços e do consumo na ponta; a análise da conta mostra antes da proposta.
+- Time shifting: carregar pela rede no horário mais barato e usar no horário de ponta; faz sentido na Tarifa Branca (baixa tensão), na tarifa horária do Grupo A (média tensão) e, a partir de abril de 2028, na Tarifa Hora Certa (ANEEL, aprovada em 11/12/2026: automática na baixa tensão para consumo médio de 1.800 kWh/mês ou mais; 1.000 kWh em 2029; 500 kWh em 2031; ponta de 3 horas no começo da noite). Se compensa depende da diferença entre os preços e do consumo na ponta; a análise da conta mostra antes da proposta.
 - Backup: na falta de luz, as baterias assumem em milissegundos e mantêm os circuitos escolhidos (equipamentos, câmaras frias, servidores, portões, iluminação).
 - Valor: depende do uso, da potência, da autonomia e da instalação; sai depois da análise. Financiamento em até 72 parcelas, sujeito a análise de crédito.
 
