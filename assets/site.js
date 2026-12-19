@@ -6,8 +6,8 @@
   var ancoras = {
     servicos: '/#solucoes', diferenciais: '/energia-solar/', tecnologia: '/energia-solar/',
     hibridos: '/energia-solar-com-baterias/', 'tutorial-video': '/energia-solar-com-baterias/',
-    bess: '/bess/', mercadolivre: '/mercado-livre-de-energia/', municipios: '/bess-municipios/',
-    beneficios: '/bess-municipios/', carregador: '/recarga-veicular/', AGRO: '/baterias-agro-plano-safra/',
+    bess: '/bess/', municipios: '/bess-municipios/',
+    beneficios: '/bess-municipios/', AGRO: '/baterias-agro-plano-safra/',
     projetos: '/projetos/', videos: '/projetos/', contato: '/contato/', 'area-cliente': '/area-do-cliente/'
   };
   if ((location.pathname === '/' || location.pathname === '/index.html') && location.hash) {

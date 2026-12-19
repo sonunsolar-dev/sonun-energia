@@ -6,10 +6,9 @@
 
 - Energia solar conectada à rede (on-grid): redução de até 85% na conta de luz, com inversor string ou microinversores.
 - Energia solar com baterias (sistema híbrido): se a rede da concessionária cair, a casa ou o comércio continua com luz em milissegundos; as baterias também podem ser usadas no horário de pico.
+- Baterias sem energia solar: baterias de lítio carregadas pela rede elétrica, sem painéis, para residências, comércios e indústrias — backup na falta de luz, peak shaving e time shifting (carregar no horário mais barato e usar na ponta).
 - BESS para empresas: armazenamento em baterias para indústria, comércio e agro — peak shaving, backup crítico e time shifting.
 - BESS para municípios: prédios e serviços públicos (UPAs, escolas) ligados no apagão e economia no horário de pico.
-- Mercado Livre de Energia: migração de empresas do Grupo A, com economia de até 30%.
-- Recarga veicular: estações de recarga para carros elétricos em postos, comércios e frotas.
 - Plano Safra 2026/27: baterias e energia solar para propriedades rurais (irrigação, ordenha, refrigeração).
 
 ## Como funciona
@@ -24,7 +23,7 @@
 
 - Região atendida: Curitiba, São José dos Pinhais, Pinhais, Colombo, Araucária, Fazenda Rio Grande, Campo Largo, Almirante Tamandaré, Piraquara, Quatro Barras e Campina Grande do Sul (PR), com equipe própria na Região Metropolitana de Curitiba; Balneário Camboriú e Vale do Itajaí (SC).
 - Financiamento em até 72 parcelas com até 120 dias de carência, sujeito a análise de crédito.
-- Os percentuais de economia ("até 85%", "até 30%") são máximos e dependem do consumo e do projeto de cada cliente.
+- Os percentuais de economia ("até 85%") são máximos e dependem do consumo e do projeto de cada cliente.
 - Contato: WhatsApp (47) 98869-2568 · contato@sonun.com.br · Instagram @sonunsolar
 
 ## Baterias para sistema solar: perguntas comuns
@@ -42,18 +41,25 @@
 - Marcas com que a SONUN trabalha: Huawei, Sungrow, FoxESS, Deye, Growatt, SAJ, Hoymiles, Canadian Solar, Unipower e Secpower, entre outras.
 - Valor: depende do projeto e sai depois da vistoria. Financiamento em até 72 parcelas, sujeito a análise de crédito.
 
+## Baterias sem energia solar: perguntas comuns
+
+- Preciso ter painéis solares para instalar baterias? Não. As baterias carregam pela rede elétrica; os painéis são opcionais e podem ser acrescentados depois com inversor híbrido.
+- Peak shaving: as baterias cobrem os picos de consumo e a demanda puxada da rede fica menor; serve principalmente para quem paga demanda contratada (média tensão) e quer evitar multa por ultrapassagem.
+- Time shifting: carregar pela rede no horário mais barato e usar no horário de ponta; faz sentido na Tarifa Branca (baixa tensão) ou na tarifa horária do Grupo A (média tensão). Se compensa depende da diferença entre os preços e do consumo na ponta; a análise da conta mostra antes da proposta.
+- Backup: na falta de luz, as baterias assumem em milissegundos e mantêm os circuitos escolhidos (equipamentos, câmaras frias, servidores, portões, iluminação).
+- Valor: depende do uso, da potência, da autonomia e da instalação; sai depois da análise. Financiamento em até 72 parcelas, sujeito a análise de crédito.
+
 ## Páginas principais
 
 - [Início](https://www.sonun.com.br/): visão geral das soluções
 - [Energia Solar](https://www.sonun.com.br/energia-solar/): sistemas on-grid residenciais, comerciais e industriais
 - [Curitiba e região](https://www.sonun.com.br/energia-solar-curitiba/): energia solar e baterias na Região Metropolitana de Curitiba, com equipe própria
-- [Para empresas](https://www.sonun.com.br/energia-solar-empresas/): energia solar, sistema híbrido com bateria, BESS e mercado livre para supermercados, açougues, frigoríficos, distribuidoras e indústrias; foto da conta pelo WhatsApp ou análise técnica de 15 minutos com especialista, sem custo
+- [Para empresas](https://www.sonun.com.br/energia-solar-empresas/): energia solar, sistema híbrido com bateria e BESS para supermercados, açougues, frigoríficos, distribuidoras e indústrias; foto da conta pelo WhatsApp ou análise técnica de 15 minutos com especialista, sem custo
 - [Baterias para sistema solar](https://www.sonun.com.br/energia-solar-com-baterias/): sistema híbrido anti apagão com baterias de lítio e simulador de autonomia
 - [Baterias para sistema solar já instalado](https://www.sonun.com.br/bateria-para-sistema-solar-instalado/): vistoria técnica sem custo para ver se o sistema solar existente aceita baterias (depende do tempo de instalação e das marcas do inversor e dos módulos); orçamento sem compromisso
+- [Baterias sem energia solar](https://www.sonun.com.br/baterias-sem-energia-solar/): baterias carregadas pela rede, sem painéis, para backup, peak shaving e time shifting em residências, comércios e indústrias
 - [BESS para Empresas](https://www.sonun.com.br/bess/): armazenamento de energia para indústria, comércio e agro
 - [BESS para Municípios](https://www.sonun.com.br/bess-municipios/): baterias para prédios públicos
-- [Mercado Livre de Energia](https://www.sonun.com.br/mercado-livre-de-energia/): economia para empresas do Grupo A
-- [Recarga Veicular](https://www.sonun.com.br/recarga-veicular/): eletropostos para postos e frotas
 - [Plano Safra 2026/27](https://www.sonun.com.br/baterias-agro-plano-safra/): baterias e solar no agro
 - [Quem somos](https://www.sonun.com.br/quem-somos/): história (desde 2019; fundadores no setor desde 2014), equipe e dados da empresa
 - [Projetos](https://www.sonun.com.br/projetos/): instalações realizadas em SC e PR
